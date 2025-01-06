@@ -1,6 +1,6 @@
 # Threat Warning System
 
-[<-Table of Contents](https://github.com/d7KrEoL/avionics/tree/main/Readme/Wiki/WIKI.md)
+[<-Table of Contents](Home)
 
 ## Operating Principles of the Threat Warning System:
 - Detects missiles within the visibility zone;
