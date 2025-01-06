@@ -1,25 +1,25 @@
 # English documentation
 ## Technical Information and Main Features
-#### 1. [Script Installation](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/Script_Install.md)
-#### 2. [Script Launch](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/Script_Start.md)
-#### 3. [Available Chat Commands](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/Chat_Commands.md)
-#### 4. [Main Menu](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/Main_Menu.md)
-#### 5. [Supported Software](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/Supported_Progs.md)
-#### 6. [FAQ - Common Issues with the Script](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/Problems.md)
+#### 1. [Script Installation](Install)
+#### 2. [Script Launch](Script-launch)
+#### 3. [Available Chat Commands](Available-Chat-Commands)
+#### 4. [Main Menu](Main-menu)
+#### 5. [Supported Software](Supported-Software)
+#### 6. [FAQ - Common Issues with the Script](FAQ)
 
 ## Main Avionics Operating Modes
-#### 1. [NAV Mode](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/Mode_NAV.md)
-#### 2. [BVR Mode](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/Mode_BVR.md)
-#### 3. [GRD Mode](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/Mode_GRD.md)
-#### 4. [LRF Mode](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/Mode_LRF.md)
-#### 5. [LND Mode](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/Mode_LND.md)
+#### 1. [NAV Mode](NAV-Mode)
+#### 2. [VRF/BVR Mode](VRF-Mode)
+#### 3. [GRD Mode](GRD-Mode)
+#### 4. [LRF Mode](LRF-Mode)
+#### 5. [LND Mode](LND-Mode)
 
 ## Auxiliary Systems
-#### 1. [Autopilot](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/Autopilot.md)
-#### 2. [Targeting Container](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/Targeting_Containder.md)
-#### 3. [Warning System](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/WarningSystem.md)
-#### 4. [Helicopter Hook/Magnet](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/Magneto.md)
-#### 5. [Voice Informant](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/RITA.md)
+#### 1. [Autopilot](Autopilot)
+#### 2. [Targeting Container](Targeting-container)
+#### 3. [Warning System](Warning-system)
+#### 4. [Helicopter Hook/Magnet](Helicopter-Hook-Magnet)
+#### 5. [Voice Informant](Voice-Informant)
 
 
 # Русскоязычная документация
@@ -44,3 +44,4 @@
 #### 3. [Система предупреждения об угрозе](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/WarningSystem.md)
 #### 4. [Вертолётный крюк/магнит](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/Magneto.md)
 #### 5. [Речевой информатор](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/RITA.md)
+
