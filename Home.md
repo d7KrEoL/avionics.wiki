@@ -8,7 +8,7 @@
 #### 6. [FAQ - Common Issues with the Script](FAQ)
 
 ## Main Avionics Operating Modes
-#### 1. [NAV Mode](NAV_Mode)
+#### 1. [NAV Mode](NAV-Mode)
 #### 2. [BVR Mode](BVR-Mode)
 #### 3. [GRD Mode](GRD-Mode)
 #### 4. [LRF Mode](LRF-Mode)
