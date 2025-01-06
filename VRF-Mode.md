@@ -1,4 +1,4 @@
-# Close Air Combat (CAC) Mode
+# Visual Range Fight / Beyond Visual Range (VRF/BVR) Mode
 
 [<-Table of Contents](Home)
 
