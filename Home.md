@@ -18,8 +18,8 @@
 #### 1. [Autopilot](Autopilot)
 #### 2. [Targeting Container](Targeting-container)
 #### 3. [Warning System](Warning-system)
-#### 4. [Helicopter Hook/Magnet](Helicopter-hook)
-#### 5. [Voice Informant](Voice-informant)
+#### 4. [Helicopter Hook/Magnet](Helicopter-Hook-Magnet)
+#### 5. [Voice Informant](Voice-Informant)
 
 
 # Русскоязычная документация
