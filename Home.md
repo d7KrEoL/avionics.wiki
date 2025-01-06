@@ -1,9 +1,9 @@
 # English documentation
 ## Technical Information and Main Features
-#### 1. [Script Installation](../Install)
-#### 2. [Script Launch](../Script-launch)
-#### 3. [Available Chat Commands](../Available-Chat-Commands)
-#### 4. [Main Menu](../Main-menu)
+#### 1. [Script Installation](Install)
+#### 2. [Script Launch](Script-launch)
+#### 3. [Available Chat Commands](Available-Chat-Commands)
+#### 4. [Main Menu](Main-menu)
 #### 5. [Supported Software](../Supported-software)
 #### 6. [FAQ - Common Issues with the Script](../FAQ)
 
