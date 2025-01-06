@@ -1,1 +1,1 @@
-Last wiki update: 06.01.2025
+Last wiki update: 06.01.2025 (English localization)
