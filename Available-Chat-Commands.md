@@ -1,6 +1,6 @@
 # Script Chat Commands:
 
-[<-Table of Contents](../Home)
+[<-Table of Contents](Home)
 
 - ````/swavionics```` - Open the script menu
 - ````/avionix```` - Duplicate command, works the same as /swavionics
