@@ -5,7 +5,7 @@
 #### 3. [Available Chat Commands](Available-Chat-Commands)
 #### 4. [Main Menu](Main-menu)
 #### 5. [Supported Software](Supported-Software)
-#### 6. [FAQ - Common Issues with the Script](FAQ)
+#### 6. [FAQ - Common Issues with the Script](FAQ-‐-Common-Issues-with-the-Script)
 
 ## Main Avionics Operating Modes
 #### 1. [NAV Mode](NAV-Mode)
