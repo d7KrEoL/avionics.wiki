@@ -1,6 +1,6 @@
 # Autopilot System
 
-[<-Table of Contents](https://github.com/d7KrEoL/avionics/tree/main/Readme/Wiki/WIKI.md)
+[<-Table of Contents](Home)
 
 > [!NOTE]
 > This section can be expanded. Share your observations on the [Discord server](https://discord.gg/QSKkNhZrTh) of the script.
