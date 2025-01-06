@@ -5,21 +5,21 @@
 #### 3. [Available Chat Commands](Available-Chat-Commands)
 #### 4. [Main Menu](Main-menu)
 #### 5. [Supported Software](Supported-Software)
-#### 6. [FAQ - Common Issues with the Script](../FAQ)
+#### 6. [FAQ - Common Issues with the Script](FAQ)
 
 ## Main Avionics Operating Modes
-#### 1. [NAV Mode](../Mode-nav)
-#### 2. [BVR Mode](../Mode-bvr)
-#### 3. [GRD Mode](../Mode-grd)
-#### 4. [LRF Mode](../Mode-lrf)
-#### 5. [LND Mode](../Mode-lnd)
+#### 1. [NAV Mode](NAV_Mode)
+#### 2. [BVR Mode](BVR-Mode)
+#### 3. [GRD Mode](GRD-Mode)
+#### 4. [LRF Mode](LRF-Mode)
+#### 5. [LND Mode](LND-Mode)
 
 ## Auxiliary Systems
-#### 1. [Autopilot](../Autopilot)
-#### 2. [Targeting Container](../Targeting-container)
-#### 3. [Warning System](../Warning-system)
-#### 4. [Helicopter Hook/Magnet](../Helicopter-hook)
-#### 5. [Voice Informant](../Voice-informant)
+#### 1. [Autopilot](Autopilot)
+#### 2. [Targeting Container](Targeting-container)
+#### 3. [Warning System](Warning-system)
+#### 4. [Helicopter Hook/Magnet](Helicopter-hook)
+#### 5. [Voice Informant](Voice-informant)
 
 
 # Русскоязычная документация
