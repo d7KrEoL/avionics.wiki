@@ -1,6 +1,6 @@
 ## Menu /swavionics /swav /avionix:
 
-[<-Table of Contents](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/WIKI.md)
+[<-Table of Contents](Home)
 
 ![Avionics Modes](https://github.com/d7KrEoL/avionics/blob/main/Readme/10.%20%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%BE%D0%B5%20%D0%BC%D0%B5%D0%BD%D1%8E.png?raw=true)
 ## 
