@@ -4,7 +4,7 @@
 #### 2. [Script Launch](Script-launch)
 #### 3. [Available Chat Commands](Available-Chat-Commands)
 #### 4. [Main Menu](Main-menu)
-#### 5. [Supported Software](../Supported-software)
+#### 5. [Supported Software](Supported-Software)
 #### 6. [FAQ - Common Issues with the Script](../FAQ)
 
 ## Main Avionics Operating Modes
