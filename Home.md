@@ -9,7 +9,7 @@
 
 ## Main Avionics Operating Modes
 #### 1. [NAV Mode](NAV-Mode)
-#### 2. [BVR Mode](BVR-Mode)
+#### 2. [VRF/BVR Mode](VRF-Mode)
 #### 3. [GRD Mode](GRD-Mode)
 #### 4. [LRF Mode](LRF-Mode)
 #### 5. [LND Mode](LND-Mode)
