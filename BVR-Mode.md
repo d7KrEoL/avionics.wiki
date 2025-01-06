@@ -1,6 +1,6 @@
 # Close Air Combat (CAC) Mode
 
-[<-Table of Contents](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/WIKI.md)
+[<-Table of Contents](Home)
 
 Intended for aerial combat in conditions of visual contact with the enemy. In versions prior to 0.1.3, this mode automatically combines with the navigation mode.
 
