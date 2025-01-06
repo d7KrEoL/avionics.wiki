@@ -1,6 +1,6 @@
 # Script Launch
 
-[<-Table of Contents](../Home)
+[<-Table of Contents](Home)
 
 1. Make sure the [script is installed correctly](https://github.com/d7KrEoL/avionics/blob/main/Readme/Wiki/Script_Install.md)
 2. Launch SAMP
