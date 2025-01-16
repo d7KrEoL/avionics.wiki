@@ -22,7 +22,7 @@
 
 1. Make a backup of important files in your game folder.
 2. Install SAMP. The recommended version is 0.3.7-**_R3_**.
-3. Install [SAMPFUNCS](https://www.blast.hk/threads/65247/), matching your SAMP client version.
+3. Install [SAMPFUNCS](https://www.blast.hk/threads/17/), matching your SAMP client version.
 4. Install the latest version of [Moonloader](https://www.blast.hk/threads/13305/).
 5. At this stage, it is recommended to launch SAMP to check that everything is installed correctly. The game should not crash, and the moonloader/moonloader.log file should save a log without errors.
 
