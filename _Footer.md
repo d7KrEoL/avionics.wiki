@@ -1,1 +1,1 @@
-Last wiki update: 06.01.2025 (English localization)
+Last wiki update: 07.01.2025 (0.1.7-beta.2001, 2001.1 script install recomendations)
