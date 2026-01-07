@@ -21,11 +21,11 @@
 ## Installation
 
 1. Make a backup of important files in your game folder.
-2. Install SAMP. The recommended version is 0.3.7-**_R3_**.
+2. Install SAMP. The recommended version is 0.3.7-**_R5_**.
 3. Install [SAMPFUNCS](https://www.blast.hk/threads/17/), matching your SAMP client version.
 4. Install the latest version of [Moonloader](https://www.blast.hk/threads/13305/). Don't forget to check `ASI Loader` `Useful scripts` and `Modules` when installing.
 > [!NOTE]
-> For script version 1.7 should be installed [Moonloader v.027.0-preview3](https://blast.hk/moonloader/files/moonloader-027.0-preview3.zip).
+> For script version 1.7-beta.2001 (not 2001.1) should be installed [Moonloader v.027.0-preview3](https://blast.hk/moonloader/files/moonloader-027.0-preview3.zip).
 > You can read more info about this version [here, on their official forum page](https://www.blast.hk/threads/13305/post-386466)
 5. At this stage, it is recommended to launch SAMP to check that everything is installed correctly. The game should not crash, and the moonloader/moonloader.log file should save a log without errors.
 6. Replace files from release avionics `.zip` archive into the root of game folder.
